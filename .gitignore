@@ -1,0 +1,13 @@
+# Salidas de compilación
+/build/
+/dist/
+/target/
+
+# Archivos específicos de NetBeans
+/nbproject/private/
+/nbproject/build-impl.xml
+/nbproject/genfiles.properties
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
